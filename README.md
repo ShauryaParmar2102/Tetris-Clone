@@ -84,6 +84,12 @@ Throughout this project, I practised:
 
 This project helped me gain practical experience with JavaScript game development and improve my familiarity with these programming concepts.
 
+## 📷 Screenshots
+
+<img width="1917" height="870" alt="image" src="https://github.com/user-attachments/assets/739db4fc-8d5e-48ae-aa28-2dcd3223d1d0" />
+
+<img width="1916" height="867" alt="image" src="https://github.com/user-attachments/assets/b4333895-6e2f-4e11-b807-b26bf581df23" />
+
 
 ## 🔮 Future Improvements
 
