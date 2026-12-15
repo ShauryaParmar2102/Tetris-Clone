@@ -82,8 +82,6 @@ Throughout this project, I practised:
 - JavaScript debugging
 - Code documentation and commenting
 
-This project helped me gain practical experience with JavaScript game development and improve my familiarity with these programming concepts.
-
 ## 📷 Screenshots
 
 <img width="1917" height="870" alt="image" src="https://github.com/user-attachments/assets/739db4fc-8d5e-48ae-aa28-2dcd3223d1d0" />
@@ -94,15 +92,23 @@ This project helped me gain practical experience with JavaScript game developmen
 ## 🔮 Future Improvements
 
 - [ ] High score tracking using localStorage
-- [ ] Start menu
-- [ ] Pause and resume functionality
-- [ ] Difficulty selection
+- [ ] Main menu with Play, Settings and Controls options
+- [ ] Pause menu with Resume, Restart and Main Menu options
+- [ ] Settings menu
+  - [ ] Adjustable music and sound effect volume
+  - [ ] Customisable keyboard controls
+  - [ ] Toggle background music and sound effects
+  - [ ] Save settings using localStorage
+- [ ] Difficulty selection (Easy, Normal and Hard)
 - [ ] Sound effects and background music
-- [ ] Ghost piece preview
-- [ ] Hold piece functionality
 - [ ] Row-clearing animations
-- [ ] Mobile touch controls
-- [ ] Controller support
+- [ ] Level progression system
+- [ ] Game over screen with final score and high score
+- [ ] Countdown before starting a new game
+- [ ] Improved UI design and menu transitions
+- [ ] Customisable colour themes
+- [ ] Reset high score option
+
 
 ## 👨‍💻 Author
 
