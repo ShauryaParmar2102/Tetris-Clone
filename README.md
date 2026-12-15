@@ -113,5 +113,3 @@ Throughout this project, I practised:
 ## 👨‍💻 Author
 
 Developed by Shaurya Parmar.
-
-This project was created as part of my ongoing JavaScript learning and game development practice to strengthen my programming, problem-solving and debugging skills.
