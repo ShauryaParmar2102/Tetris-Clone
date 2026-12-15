@@ -187,6 +187,9 @@ function getInitialState() {
         // Starts the player's score at zero.
         score: 0,
 
+        // Tracks the total number of rows cleared.
+        rowsCleared: 0,
+
         // Stores the progress and speed of gravity.
         gravity: {
             progress: 0,
@@ -408,8 +411,12 @@ function handleCurrentPieceLanding(state) {
     // Awards points based on how many lines are cleared at once.
     const lineScores = [0, 100, 300, 500, 800];
 
-    // Adds the earned points to the player's total score.
-    state.score += lineScores[clearedLines] || 0;
+    // Awards 10 points for landing a piece,
+    // plus bonus points for clearing complete lines.
+    state.score += 10 + (lineScores[clearedLines] || 0);
+
+    // Updates the total number of rows cleared.
+    state.rowsCleared += clearedLines;
 
     // Creates a new piece using the next shape ID.
     const newPiece = createCurrentPiece(state.nextShapeId);
@@ -571,6 +578,11 @@ function render(ctx, state) {
     ctx.fillText('Score:', SIDEBAR_CONTENT_X, SIDEBAR_CONTENT_Y + BLOCK_SIZE * 5);
     ctx.fillText(score, SIDEBAR_CONTENT_X, SIDEBAR_CONTENT_Y + BLOCK_SIZE * 6);
 
+    // Displays the total number of rows cleared.
+    ctx.fillText('Rows:', SIDEBAR_CONTENT_X, SIDEBAR_CONTENT_Y + BLOCK_SIZE * 8);
+
+    ctx.fillText(state.rowsCleared.toString(), SIDEBAR_CONTENT_X, SIDEBAR_CONTENT_Y + BLOCK_SIZE * 9);
+
     // STATE GAME OVER
     if (state.isGameOver) {
         // Draws a dark transparent overlay over the playing grid.
@@ -654,9 +666,6 @@ function main() {
 
         // Draws the updated game state on the canvas.
         render(ctx, state);
-
-        // Logs the left movement input for debugging purposes.
-        console.log(inputs.moveLeft);
 
         // Schedules the next frame of the game loop.
         requestAnimationFrame(loop);
